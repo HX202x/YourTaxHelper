@@ -24,23 +24,6 @@ Mit Java 11 oder neuer und den [offiziellen KoSIT-Dateien](https://github.com/it
 python scripts/check_xrechnung.py --jar /pfad/validator.jar --config /pfad/config --output pruefberichte
 ```
 
-## Lokal starten
-
-```sh
-npm install
-npm run build
-python -m pip install -r requirements.txt
-python manage.py migrate
-```
-
-```powershell
-$env:DEMO_PASSWORD = "gTYqmgk3OikFDDGv9CrGvW5Zh9iB7YfHN9cxcUEBi5Y="
-python manage.py seed_demo
-python manage.py runserver
-```
-
-Danach http://127.0.0.1:8000 öffnen und als `taxstaff` anmelden. Lokal wird standardmäßig SQLite verwendet. Für PostgreSQL die Verbindungs-URL als `DATABASE_URL` bereitstellen. Optional `GEMINI_API_KEY` serverseitig setzen und nur fiktive Daten mit dem kostenlosen Tarif verwenden.
-
 ## Architektur
 
 - Django interpretiert ausgewählte UBL- und CII-Felder. Bei ZUGFeRD wird die eingebettete XML-Datei gelesen. Originalbytes und SHA-256 werden separat vom strukturierten Datensatz gespeichert.
