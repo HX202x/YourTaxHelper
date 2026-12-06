@@ -1,7 +1,5 @@
 # YourTaxHelper
 
-[Open the Render demo](https://yourtaxhelper-demo.onrender.com/)
-
 [![CI checks](https://github.com/HX202x/YourTaxHelper/actions/workflows/xrechnung.yml/badge.svg?branch=main&event=push)](https://github.com/HX202x/YourTaxHelper/actions/workflows/xrechnung.yml)
 
 [Deutsch](README.md) · **English**
@@ -10,7 +8,9 @@ YourTaxHelper is a German-language full-stack application for in-house tax teams
 
 ## What the demo shows
 
-Sign in with the username `taxstaff` and the password `gTYqmgk3OikFDDGv9CrGvW5Zh9iB7YfHN9cxcUEBi5Y=`.
+| Entry point | Username | Demo password |
+| --- | --- | --- |
+| [Online banking](https://yourtaxhelper-demo.onrender.com/) | `taxstaff` | `gTYqmgk3OikFDDGv9CrGvW5Zh9iB7YfHN9cxcUEBi5Y=` |
 
 Open the fictional invoices with an invited account. The review page shows the original invoice, the extracted fields, a suggested expense category, and results from selected invoice field checks. The preloaded category suggestion is labeled as simulated.
 
