@@ -10,7 +10,9 @@ Deutschsprachige Full-Stack-Anwendung für die interne Prüfung elektronischer E
 
 ## Einladungsdemo
 
-Melden Sie sich mit dem Benutzernamen `taxstaff` und dem Passwort `gTYqmgk3OikFDDGv9CrGvW5Zh9iB7YfHN9cxcUEBi5Y=` an.
+| Zugang | Benutzername | Demo-Passwort |
+| --- | --- | --- |
+| [YourTaxHelper](https://yourtaxhelper-demo.onrender.com/) | `taxstaff` | `gTYqmgk3OikFDDGv9CrGvW5Zh9iB7YfHN9cxcUEBi5Y=` |
 
 Einladungszugang anfordern und die fiktiven Rechnungen öffnen. Die Anwendung zeigt den gespeicherten Kostenkategorievorschlag, die Rechnungsdaten und die implementierten Feldprüfungen. Das vorbefüllte KI-Beispiel ist als simuliert gekennzeichnet.
 
