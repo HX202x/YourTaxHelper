@@ -18,11 +18,6 @@ Die XML-Datei in `taxapp/fixtures/` verwendet UBL 2.1 mit XRechnung-3.0-Profilke
 
 Der GitHub-Workflow **Anwendung und XRechnung prüfen** baut die React-Oberfläche und testet den Django-Login, Rollenrechte, die Speicherung der Originaldatei. Parallel prüft KoSIT Validator 1.6.3 mit der XRechnung-3.0.2-Konfiguration vom 31. August 2026 die Demorechnung. Der Job erwartet deren Annahme und die Ablehnung einer Variante ohne Käuferreferenz (BR-DE-15). Er veröffentlicht die XML- und HTML-Berichte als Workflow-Artefakt.
 
-Mit Java 11 oder neuer und den [offiziellen KoSIT-Dateien](https://github.com/itplr-kosit/validator-configuration-xrechnung/blob/master/docs/usage.md) lässt sich dieselbe Prüfung lokal starten. Das Ausgabeverzeichnis muss für jeden Lauf neu sein.
-
-```sh
-python scripts/check_xrechnung.py --jar /pfad/validator.jar --config /pfad/config --output pruefberichte
-```
 
 ## Architektur
 
