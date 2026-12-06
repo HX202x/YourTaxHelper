@@ -23,5 +23,4 @@ Der GitHub-Workflow **Anwendung und XRechnung prüfen** baut die React-Oberfläc
 
 - Django interpretiert ausgewählte UBL- und CII-Felder. Bei ZUGFeRD wird die eingebettete XML-Datei gelesen. Originalbytes und SHA-256 werden separat vom strukturierten Datensatz gespeichert.
 - Die implementierten Feldprüfungen zeigen ausgewählte Prüfindikatoren zu § 14 Abs. 4 UStG. Sie sind eine Vorprüfung. XML-Schemavalidierung, Sonderfälle, Unternehmens-SSO und ein vollständiger Nachweis zum Vorsteuerabzug sind offen.
-- RAG sucht anhand der Rechnungspositionen nach passenden internen Richtlinien. Gemini schlägt damit eine Kostenkategorie vor und nennt den Rechnungsbeleg sowie die verwendete Richtlinie.
 - Gemini erhält kurze Positionsbeschreibungen und schlägt eine interne Kostenkategorie vor. Entscheidungen werden zusammen mit dem jeweils letzten Vorschlag und dem Prüfer gespeichert.
